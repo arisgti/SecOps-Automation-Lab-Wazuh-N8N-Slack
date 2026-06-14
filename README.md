@@ -56,8 +56,8 @@ In this lab:
 
 ## ⚡ Attack Simulation
 
-Command used: hydra -l testaccnt -P passwordlist.txt 192.168.198.134 ssh
-AlertLogs.PNG
+
+
 
 
 ## 📌 Notes:
@@ -65,6 +65,8 @@ AlertLogs.PNG
 - `testaccnt` → target user account  
 - `passwordlist.txt` → a **dummy collection of passwords used for testing purposes only**  
 - The command performs repeated SSH login attempts against the target system
+- hydra -l testaccnt -P passwordlist.txt 192.168.198.134 ssh
+
 ![Brute Force Command](BruteForceCmd.PNG)
   ---
 
