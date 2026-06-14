@@ -93,3 +93,7 @@ The addition of email alerting enhances real-time monitoring by notifying admini
 
 Using Hydra allows simulation of real-world attack behavior in a controlled home lab environment, helping improve detection and analysis skills.
 
+## 🎥 Simulation Brute Force Attack Demo
+
+[![Watch the video](https://img.youtube.com/vi/BYeje_XXpkc/0.jpg)](https://youtu.be/BYeje_XXpkc)
+
