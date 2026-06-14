@@ -57,7 +57,7 @@ In this lab:
 ## ⚡ Attack Simulation
 
 Command used: hydra -l testaccnt -P passwordlist.txt 192.168.198.134 ssh
-
+AlertLogs.PNG
 
 
 ## 📌 Notes:
@@ -65,25 +65,25 @@ Command used: hydra -l testaccnt -P passwordlist.txt 192.168.198.134 ssh
 - `testaccnt` → target user account  
 - `passwordlist.txt` → a **dummy collection of passwords used for testing purposes only**  
 - The command performs repeated SSH login attempts against the target system
-
+![Brute Force Command](BruteForceCmd.PNG)
   ---
 
 ## 📊 Detection & Results
 
 - Multiple failed login attempts are generated on the target system
-
+![Threat Hunting](ThreatHuntingEvent.PNG)
  
 - Wazuh collects and analyzes authentication logs
 - Logs show repeated login failures targeting the `testaccnt` account
-  
+  ![Alert Logs](AlertLogs.PNG)
 
   
 - Alerts are triggered indicating possible brute force activity
-  
+  ![Inspect Details](InspectDetails.PNG)
 
  
 - ✅ **Email notifications were successfully received when the alerts were triggered**
-  
+     ![Email Alert](EmailAlertNotif.PNG)
 
 ## ✅ Conclusion
 
