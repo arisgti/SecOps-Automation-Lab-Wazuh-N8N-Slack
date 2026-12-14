@@ -41,7 +41,7 @@ Wazuh provides key capabilities such as:
 EICAR (European Institute for Computer Antivirus Research) provides a standardized antivirus test file used to safely evaluate the detection capabilities of antivirus and endpoint security solutions.
 
 ---
-🤖 What is n8n?
+## 🤖 What is n8n?
 
 n8n is an open-source, workflow automation platform that connects different applications, services, and APIs to automate tasks with minimal coding.
 
@@ -55,7 +55,7 @@ In this Home Lab, n8n is integrated with Wazuh to:
 - Reduce manual effort in security monitoring
 
 ---
-💬 What is Slack?
+## 💬 What is Slack?
 
 Slack is a cloud-based communication and collaboration platform that allows teams to exchange messages, share information, and receive automated notifications.
 
@@ -71,7 +71,7 @@ In this Home Lab, Slack is integrated with Wazuh through n8n to:
 Projects in This Repository
 You can explore the completed projects in the following folders:
 
-🚨 Brute Force Simulation Attack
+## 🚨 Brute Force Simulation Attack
 This project demonstrates how Wazuh detects and responds to brute force login attempts.
 
 - Attack simulation against a target system
@@ -79,7 +79,7 @@ This project demonstrates how Wazuh detects and responds to brute force login at
 - Alerts generated in Wazuh dashboard
 - Incident investigation and evidence collection
 
-🛡️ Malware Detection & Active Response
+## 🛡️ Malware Detection & Active Response
 This project focuses on detecting malicious activity and triggering automated responses.
 
 - Detection of suspicious files or behavior
@@ -87,7 +87,7 @@ This project focuses on detecting malicious activity and triggering automated re
 - Automated blocking or mitigation actions
 - Alert notifications and analysis
   
-🤖 n8n AI Agent Integration
+## 🤖 n8n AI Agent Integration
 
 This project demonstrates the integration of n8n workflow automation and an AI agent with Wazuh to enhance security alert analysis and incident response.
 - Integrated Wazuh with n8n for automated security workflows
@@ -96,7 +96,7 @@ This project demonstrates the integration of n8n workflow automation and an AI a
 - Used AI-assisted analysis to provide additional context for security events
 - Explored AI-driven security operations and incident response automation
 
-🔔 Slack Security Alert Notifications
+## 🔔 Slack Security Alert Notifications
 
 This project demonstrates automated security alert notifications by integrating Wazuh, n8n, and Slack.
 
