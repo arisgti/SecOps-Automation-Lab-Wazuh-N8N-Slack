@@ -26,7 +26,38 @@ Wazuh provides key capabilities such as:
 - Active response automation
 
 ---
+🦠 What is EICAR?
 
+EICAR (European Institute for Computer Antivirus Research) provides a standardized antivirus test file used to safely evaluate the detection capabilities of antivirus and endpoint security solutions.
+
+---
+🤖 What is n8n?
+
+n8n is an open-source, workflow automation platform that connects different applications, services, and APIs to automate tasks with minimal coding.
+
+It supports AI integration, webhooks, and event-driven automation, making it useful for cybersecurity operations.
+
+In this Home Lab, n8n is integrated with Wazuh to:
+- Automate security alert processing
+- Integrate an AI agent for security alert analysis
+- Connect Wazuh with external applications using APIs and webhooks
+- Automate security notifications through Slack
+- Reduce manual effort in security monitoring
+
+---
+💬 What is Slack?
+
+Slack is a cloud-based communication and collaboration platform that allows teams to exchange messages, share information, and receive automated notifications.
+
+It supports integrations with external applications, making it useful for IT operations and security monitoring.
+
+In this Home Lab, Slack is integrated with Wazuh through n8n to:
+- Receive automated security alert notifications
+- Provide visibility into detected security events
+- Centralize security notifications in a Slack channel
+- Support faster awareness and investigation of potential security incidents
+
+---
 Projects in This Repository
 You can explore the completed projects in the following folders:
 
@@ -74,24 +105,33 @@ This project demonstrates automated security alert notifications by integrating 
 - Windows Endpoint (optional)
 - SSH / RDP services for simulation
 - Wazuh Dashboard & Agents
-
+- AI Agent Integration
+- Slack Notifications
+- Webhooks & API Integrations
 ---
 
-## 📸 Screenshots & Evidence
+## 📸 Screenshots, Video & Evidence
 
 Inside each project folder, you will find:
 - Alert logs
 - Detection screenshots
 - Command execution outputs
 - Incident investigation details
+- AI Agent workflow screenshots
+- Video demonstrations of security automation
+- Slack security alert notifications
+
 
 ---
 
 ## 🚀 Continuous Updates
 
-This Wazuh Home Lab is an ongoing project. You can explore the currently completed work in:
-- `BruteForceSimulationAttack`
-- `Malware-Detection-ActiveResponse`
+his Wazuh Home Lab is an ongoing project focused on cybersecurity monitoring, threat detection, AI-assisted security analysis, and automated incident response.
+
+- ✅ Brute Force Simulation Attack
+- ✅ Malware Detection & Active Response
+- ✅ n8n AI Agent Integration
+- ✅ Slack Security Alert Notifications
 
 More simulations, detections, and security use-cases will be continuously added as part of the Wazuh Home Lab series.
 
@@ -106,6 +146,11 @@ Stay tuned for future updates 🚀
 - Configuring alert rules and responses
 - Performing log analysis and threat hunting
 - Automating incident response
+- Integrating Wazuh with n8n workflow automation
+- Implementing AI agents for security alert analysis
+- Automating security notifications through Slack
+- Understanding API and webhook integrations
+- Exploring AI-assisted security operations
 
 ---
 
