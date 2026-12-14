@@ -27,23 +27,42 @@ Wazuh provides key capabilities such as:
 
 ---
 
-## 📁 Projects in This Repository
-
+Projects in This Repository
 You can explore the completed projects in the following folders:
 
-### 🚨 Brute Force Simulation Attack
+🚨 Brute Force Simulation Attack
 This project demonstrates how Wazuh detects and responds to brute force login attempts.
-- Attack simulation against a target system
-- Detection through log analysis
-- Alerts generated in Wazuh dashboard
-- Incident investigation and evidence collection
 
-### 🛡️ Malware Detection & Active Response
+Attack simulation against a target system
+Detection through log analysis
+Alerts generated in Wazuh dashboard
+Incident investigation and evidence collection
+
+🛡️ Malware Detection & Active Response
 This project focuses on detecting malicious activity and triggering automated responses.
-- Detection of suspicious files or behavior
-- Wazuh active response configuration
-- Automated blocking or mitigation actions
-- Alert notifications and analysis
+
+Detection of suspicious files or behavior
+Wazuh active response configuration
+Automated blocking or mitigation actions
+Alert notifications and analysis
+🤖 n8n AI Agent Integration
+This project demonstrates the integration of n8n workflow automation and an AI agent with Wazuh to enhance security alert analysis and incident response.
+
+Integrated Wazuh with n8n for automated security workflows
+Implemented an AI agent to analyze and interpret Wazuh security alerts
+Automated alert processing to reduce manual investigation
+Used AI-assisted analysis to provide additional context for security events
+Explored AI-driven security operations and incident response automation
+
+🔔 Slack Security Alert Notifications
+
+This project demonstrates automated security alert notifications by integrating Wazuh, n8n, and Slack.
+
+Integrated Slack with n8n for automated security notifications
+Configured workflows to process Wazuh security alerts
+Automatically delivered security alert notifications to Slack
+Improved security event visibility through centralized notifications
+Demonstrated automated communication of security incidents
 
 ---
 
