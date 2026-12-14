@@ -319,5 +319,8 @@ Overall, this Home Lab demonstrates how traditional SIEM/XDR capabilities can be
 
 🎥 EICAR Detection, Wazuh Active Response & n8n AI Agent Demo
 
-https://youtu.be/ySwrItnbhDc
+
+[![Watch the video](https://img.youtube.com/vi/ySwrItnbhDc/hqdefault.jpg)](https://youtu.be/ySwrItnbhDc)
+
+
 
