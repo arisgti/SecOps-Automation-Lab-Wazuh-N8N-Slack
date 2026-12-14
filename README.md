@@ -1,15 +1,25 @@
 
-# 🔐 Wazuh Home Lab
+# 🔐 Security Operation| Automation Home Lab | Wazuh-n8n-Slack
 
 ## 🧪 About This Home Lab
 
-This Home Lab is built to simulate real-world cybersecurity scenarios using Wazuh. The goal is to gain hands-on experience in detecting, analyzing, and responding to security incidents in a controlled environment.
 
-The lab demonstrates how Wazuh can:
-- Detect brute force attempts
-- Respond automatically to malicious activity
-- Monitor endpoints for suspicious behavior
-- Generate alerts and logs for investigation
+This Home Lab is built to simulate real-world cybersecurity scenarios using Wazuh SIEM/XDR, integrated with n8n AI Agent and Slack for security automation, AI-assisted threat analysis, and automated alert notifications.
+
+The lab demonstrates how Wazuh, n8n AI Agent, and Slack can work together to:
+
+- Detect brute force login attempts
+- Detect simulated malware threats using the EICAR antivirus test file
+- Respond automatically to malicious activity through Wazuh Active Response
+- Monitor Windows and Linux endpoints for suspicious behavior
+- Generate security alerts and logs for investigation
+- Integrate Wazuh with n8n for automated security workflows
+- Retrieve and analyze security alerts using natural language through n8n AI Agent Chat
+- Perform AI-assisted threat analysis and map security alerts to the MITRE ATT&CK framework
+- Automatically send Wazuh security alert notifications to Slack
+- Improve security event visibility and streamline incident investigation through AI-assisted automation
+  
+The goal is to gain hands-on experience in detecting, analyzing, investigating, and responding to security incidents in a controlled environment while exploring how AI and workflow automation can enhance Security Operations Center (SOC) capabilities.
 
 ---
 
