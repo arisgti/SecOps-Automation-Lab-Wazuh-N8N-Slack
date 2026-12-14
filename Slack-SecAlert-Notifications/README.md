@@ -383,7 +383,7 @@ Note: The 1-minute schedule is a polling interval, not a guarantee of immediate 
 The project include a recorded video demonstration covering:
 Wazuh FIM, EICAR Detection & Automated Slack Security Alerts Demo
 
-https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg](https://youtu.be/VIDEO_ID)
+[![Watch the video](https://img.youtube.com/vi/DhaHcSTXG8c/0.jpg)](https://youtu.be/DhaHcSTXG8c)
 
 1. File Integrity Monitoring Simulation
 
